@@ -1,0 +1,12 @@
+{
+  "zero_cross_count": {
+    "prefix": "zero_cross_count",
+    "body": "zero_cross_count(${1:samples})",
+    "description": "Zero Cross Count \u00b7 Count sign changes in sampled audio, ignoring zero-valued plateaus."
+  },
+  "Import zero_cross_count": {
+    "prefix": "use_zero_cross_count",
+    "body": "use vendor::zero_cross_count::zero_cross_count;",
+    "description": "Import the installed Zero Cross Count module"
+  }
+}
