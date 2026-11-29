@@ -6,6 +6,9 @@ Count sign changes in sampled audio, ignoring zero-valued plateaus.
 
 Audio and image processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-zero-cross-count](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-zero-cross-count.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-zero-cross-count)
+
 ## Function
 
 ```blyx
